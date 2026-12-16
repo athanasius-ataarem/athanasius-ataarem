@@ -16,8 +16,8 @@ and run the organisation's software on my own: a fleet-management system, a sing
 service, a leave portal and an IT helpdesk. Through **Athan Digital** I build systems for
 clients, including a guest-lodge booking system with mobile-money payments.
 
-🎬 **Start here → [Portfolio](https://github.com/athanasius-ataarem/portfolio)**: screenshots,
-narrated demos and engineering notes.<br/>
+🎬 **Start here → [ataarem.com](https://ataarem.com/?utm_source=github)**: walkthrough videos,
+case studies and the systems' live status.<br/>
 The production code is in private repositories because it belongs to my employer and my
 clients. **I'm happy to walk through it on a call.**
 
